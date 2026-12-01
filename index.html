@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>壱吉屋 年末年始の持ち帰り予約</title>
+<script charset="utf-8" src="https://static.line-scdn.net/liff/edge/2/sdk.js"></script>
+</head>
+<body style="margin:0;background:#fff6e6">
+<p id="ld" style="font:18px sans-serif;text-align:center;padding:80px 16px;color:#4a3b2c">読み込み中です…</p>
+<script>
+window.API_URL = "https://script.google.com/macros/s/AKfycbw0DdlYFxt1hLoWCaoH1_8NLnzCOk75TRztFjnZm8wU1AdsasBLYpHZgx9P6c0VuTjS1Q/exec";
+window.LIFF_ID = "2012890954-yDTK72gZ";
+fetch(window.API_URL + "?page=1")
+  .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+  .then(function (h) { document.open(); document.write(h); document.close(); })
+  .catch(function () { document.getElementById("ld").textContent = "読み込めませんでした。少し時間をおいて、開き直してください。"; });
+</script>
+</body>
+</html>
