@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>壱吉屋 テイクアウト注文（お試し）</title>
+</head>
+<body style="margin:0;background:#fff6e6">
+<p id="ld" style="font:18px sans-serif;text-align:center;padding:80px 16px;color:#4a3b2c">読み込み中です…</p>
+<script>
+// お試し版（友だちに触ってもらう用）。注文してもお店には届きません。
+fetch("https://script.google.com/macros/s/AKfycbw0DdlYFxt1hLoWCaoH1_8NLnzCOk75TRztFjnZm8wU1AdsasBLYpHZgx9P6c0VuTjS1Q/exec?page=demo")
+  .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+  .then(function (h) { if (h.indexOf('TKDemo') < 0) throw new Error('not demo'); document.open(); document.write(h); document.close(); })
+  .catch(function () { document.getElementById("ld").textContent = "読み込めませんでした。少し時間をおいて、開き直してください。"; });
+</script>
+</body>
+</html>
